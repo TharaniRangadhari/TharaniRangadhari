@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Tharani 👋
 
-<!--
-**TharaniRangadhari/TharaniRangadhari** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Senior QA Engineer based in Auckland, New Zealand.
 
-Here are some ideas to get you started:
+I focus on quality engineering from requirements to release,
+helping teams build reliable software.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## My projects
+- **UrCare** — Healthcare management system
+- **ST-Travels-NZ** — Travel management system
+- **SMS test cases** — Software testing documentation
+
+## What you'll find here
+Software projects, test cases, and quality engineering work.
+
+🔭 I’m currently working on Personalize projects.
+🌱 I’m currently growing myself.
+📫 Reach me via LinkedIn.
